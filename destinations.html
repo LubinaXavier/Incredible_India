@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>destinations</title>
+  <script src="https://kit.fontawesome.com/b3425f7943.js" crossorigin="anonymous"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abel&family=Archivo:ital,wght@0,100..900;1,100..900&family=Arimo:ital,wght@0,400..700;1,400..700&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Fredericka+the+Great&family=Gravitas+One&family=Great+Vibes&family=League+Spartan:wght@100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=M+PLUS+Rounded+1c&family=Manrope:wght@200..800&family=Merienda:wght@300..900&family=Miltonian&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Playball&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sorts+Mill+Goudy:ital@0;1&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Tagesschrift&family=The+Nautigal:wght@400;700&family=Train+One&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  <style>
+
+        * {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Montserrat", sans-serif;
+
+
+}
+
+.main-header {
+  background-color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 90px;
+
+}
+
+.containers {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  color: white;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  color: white;
+  text-align: center;
+  position: relative;
+  right: 320px;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6e00;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  right: 320px;
+}
+
+
+i {
+  color: white;
+  gap: 50px;
+  font-size: 28px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-size: 30px;
+  position: relative;
+  left: 800px;
+}
+
+.header-icons a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.header-icons a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+
+.nav-text {
+  position: relative;
+  top: 930px;
+  left: 30px;
+  z-index: 10;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+
+.nav-text a {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(5px);
+  transition: background 0.3s, color 0.3s;
+  font-family: "Montserrat", sans-serif;
+}
+
+.nav-text a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+    .regions-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      max-width: 1300px;
+      margin: auto ;
+      margin-top: 80px;
+   
+    }
+
+    .region {
+      width: 180px;
+      text-align: center;
+    }
+
+    .region img {
+      width: 70px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .region h3 {
+      color: #1f8dd6;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    .region ul {
+      list-style: none;
+      text-align: center;
+      padding: 0;
+    }
+
+    .region ul li {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .region {
+        width: 45%;
+      }
+    }
+
+    
+    @media (max-width: 480px) {
+      .region {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+
+      .region h3 {
+        font-size: 16px;
+      }
+
+      .region ul li {
+        font-size: 14px;
+      }
+    }
+
+    .close {
+      position: absolute;
+      top: 100px;
+      right: 40px;
+    }
+
+    .close-button {
+      font-size: 2rem;
+      color: black;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+    <header class="main-header">
+      <div class="containers">
+         <div id="logo"><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/incredible_india.html#india360" aria-label="Logo Link"><img src="india001.svg" alt="Logo Image" /></a>
+</div>
+        <div class="header-icons">
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/user.html"><i class="fa-solid fa-user"></i></a>
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/likes.html"><i class="fa-regular fa-heart"></i></a>
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/menu.html"><i class="fa-solid fa-bars"></i></a>
+        </div>
+        <nav class="navbar">
+          <ul class="nav-links">
+
+            <li><a href="#">Destinations</a></li>
+            <li><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/experience.html">Experiences</a></li>
+            <li><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/plan.html">Plan Your Trip</a></li>
+
+          </ul>
+        </nav>
+      </div>
+
+    </header>
+    
+    <div class="regions-container">
+        <div class="close">
+      <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/incredible_india.html" class="close-button">✕</a>
+    </div>
+    <div class="region">
+      <img src="travel/india17.png" alt="India Map"/>
+      <h3>North</h3>
+      <ul>
+        <li>Chandigarh</li>
+        <li>Delhi</li>
+        <li>Haryana</li>
+        <li>Himachal Pradesh</li>
+        <li>Jammu and Kashmir</li>
+        <li>Ladakh</li>
+        <li>Punjab</li>
+        <li>Rajasthan</li>
+        <li>Uttar Pradesh</li>
+        <li>Uttarakhand</li>
+      </ul>
+    </div>
+
+    <div class="region">
+      <img src="travel/india18.png" alt="India Map"/>
+      <h3>North East</h3>
+      <ul>
+        <li>Arunachal Pradesh</li>
+        <li>Assam</li>
+        <li>Manipur</li>
+        <li>Meghalaya</li>
+        <li>Mizoram</li>
+        <li>Nagaland</li>
+        <li>Sikkim</li>
+        <li>Tripura</li>
+      </ul>
+    </div>
+
+    <div class="region">
+      <img src="travel/india19.png" alt="India Map"/>
+      <h3>East</h3>
+      <ul>
+        <li>Andaman and Nicobar Islands</li>
+        <li>Bihar</li>
+        <li>Jharkhand</li>
+        <li>Odisha</li>
+        <li>West Bengal</li>
+      </ul>
+    </div>
+
+    <div class="region">
+      <img src="travel/india20.png" alt="India Map"/>
+      <h3>Central</h3>
+      <ul>
+        <li>Chhattisgarh</li>
+        <li>Madhya Pradesh</li>
+      </ul>
+    </div>
+
+    <div class="region">
+      <img src="travel/india21.png" alt="India Map"/>
+      <h3>West</h3>
+      <ul>
+        <li>Dadra and Nagar Haveli and Daman and Diu</li>
+        <li>Goa</li>
+        <li>Gujarat</li>
+        <li>Maharashtra</li>
+      </ul>
+    </div>
+
+    <div class="region">
+      <img src="travel/india22.png" alt="India Map"/>
+      <h3>South</h3>
+      <ul>
+        <li>Andhra Pradesh</li>
+        <li>Karnataka</li>
+        <li>Kerala</li>
+        <li>Lakshadweep</li>
+        <li>Puducherry</li>
+        <li>Tamil Nadu</li>
+        <li>Telangana</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>

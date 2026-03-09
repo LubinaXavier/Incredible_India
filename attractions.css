@@ -1,0 +1,1027 @@
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Montserrat", sans-serif;
+
+
+}
+
+.main-header {
+  background-color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 90px;
+
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+ 
+
+}
+
+ 
+.navbar .nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  color: white;
+  text-align: center;
+  position: relative;
+  right: 320px;
+  cursor: pointer;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6e00;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  right: 320px;
+}
+
+.video {
+  overflow: hidden;
+}
+
+i {
+  color: white;
+  gap: 50px;
+  font-size: 28px;
+}
+
+.header-icons {
+  display: flex;
+ 
+  gap: 40px;
+  color: white;
+  font-size: 1.2rem;
+  position: relative;
+  justify-content: flex-end;
+  top: -60px;
+  margin-right: 20px;
+
+}
+
+.header-icons a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.header-icons a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-wrap: wrap;
+    justify-content: space-between;
+     width: 100%;
+     flex-direction: column;
+  }
+
+  #logo {
+    width: 70px;
+        height: 70px;
+        position: fixed;
+        border-radius: 0px 0px 50% 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
+        top: 0px;
+        z-index: 5;
+        left: 0px;
+
+  }
+  #logo img {
+        width: 40px;
+        height: 40px;
+        left: -20px;
+    }
+
+  .navbar .nav-links {
+    position: static;
+    
+    gap: 1.5rem;
+    justify-content: center;
+    width: 100%;
+
+  }
+
+  .navbar .nav-links a {
+    right: 0;
+    font-size: 18px;
+  }
+
+  .header-icons {
+    left: 0;
+    gap: 20px;
+   font-size: smaller;
+    width: 100%;
+    margin-top: -25px;
+    display: flex;
+    justify-content: flex-end;
+  }
+}@media (max-width: 480px) {
+  
+ 
+
+
+  .container {
+    flex-direction: column;
+    
+    gap: 10px;
+    width: 100%;
+    padding: 0.5rem 1rem;
+    flex-wrap: wrap;
+  }
+
+
+  #logo {
+    position: static;
+    justify-content: center;
+  }
+  #logo img {
+    height: 150px;
+     width: 150px;
+     margin-top:-60px;
+  }
+
+  
+  .header-icons {
+    position: static;
+    gap: 15px;
+    font-size: 16px;
+    justify-content: center;
+    margin-top: -5px;
+  }
+  .header-icons a {
+    color: white;
+     font-size: 16px;
+  }
+
+ 
+  .navbar {
+    width: 100%;
+    margin-top: -30px;
+  }
+  .navbar .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    
+  }
+  .navbar .nav-links a {
+    position: static;
+    font-size: 14px;
+  }
+   header {
+        width: 100vw;
+    }
+   
+}
+.attraction-hero {
+  height: 80vh;
+  background: url('attractions/india13.jpeg') no-repeat center center/cover;
+  position: relative;
+}
+
+.attraction-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.attraction-content p {
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.attraction-content h1 {
+  font-size: 90px;
+  color: #fff;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .attraction-content h1 {
+    font-size: 2.5rem;
+  }
+}
+   section.attractions {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+   
+    .cards-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 200px;
+    }
+
+    .card {
+      position: relative;
+      width: 420px;
+      height: 620px;
+      border-radius: 25px;
+      overflow: hidden;
+      cursor: pointer;
+      animation: slide-in 0.8s ease-in-out;
+      -webkit-animation: slide-in 0.8s ease-in-out;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card:hover {
+      transform: translateY(-45px);
+      box-shadow: 30px 30px 30px rgba(0,0,0,0.3);
+    }
+
+    .card .label {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+    }
+
+   
+     .discover-btn {
+      display: block;
+      margin: 30px auto;
+      background: red;
+      color: white;
+      padding: 10px 30px;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      text-decoration: none;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .discover-btn:hover {
+      background-color: darkred;
+    }
+
+    
+    @keyframes slide-in {
+      from {
+        opacity: 0;
+        -webkit-transform: translateY(50px);
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        -webkit-transform: translateY(0);
+        transform: translateY(0);
+      }
+    }
+
+   
+    .hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+  color: #fff;
+  z-index: 2;
+}
+.overlay-content h1{
+     color:#66B2E2;
+     font-size: 110px;
+     font-weight: 900;
+     position: absolute;
+     top: 20px;
+ /* left: 40%; */
+
+}
+.overlay-content p{
+     color:#66B2E2;
+     font-size: 30px;
+     font-weight: 400;
+     position: absolute;
+     top: 160px;
+ /* left: 40%; */
+
+}
+.slider-container {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+     
+      padding: 50px 0;
+    }
+
+    .card-track {
+      display: flex;
+      width: calc(300px * 16); 
+      /* height: 700px; */
+    
+    }
+    @-webkit-keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+  .wonder-carousel-section {
+ 
+  width:100%;
+  height:80vh;
+  background: url("attractions/india30.jpg") no-repeat center center/cover;
+  text-align: center;
+  
+}
+
+.wonder-heading {
+  font-size: 120px;
+  color: white;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.wonder-slider {
+  overflow: hidden;
+  width: 100%;
+ 
+  margin: 0 auto;
+  position: relative;
+}
+
+.wonder-track {
+  display: flex;
+  width: calc(250px * 8);
+  animation: slideWonders 30s infinite ease-in-out;
+}
+
+.wonder-card {
+  width: 900px;
+  height: 600px;
+  margin: 0 10px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  transform: scale(0.85);
+  transition: transform 0.5s ease;
+}
+.wonder-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wonder-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+.wonder-caption h3 {
+  margin-top: -90px;
+  font-size: 32px;
+  color: #f7b32b;
+  font-weight: bold;
+}
+
+.wonder-caption p {
+  margin: -10px 20 0;
+  font-size: 22px;
+}
+.wonder-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+  cursor:pointer;
+}
+.wonder-card img:hover{
+  animation: scalecenter;
+}
+
+@keyframes slideWonders {
+  0%, 5% {
+    transform: translateX(0);
+  }
+  10%, 15% {
+    transform: translateX(-270px);
+  }
+  20%, 25% {
+    transform: translateX(-540px);
+  }
+  30%, 35% {
+    transform: translateX(-810px);
+  }
+  40%, 45% {
+    transform: translateX(-1080px);
+  }
+  50%, 55% {
+    transform: translateX(-1350px);
+  }
+  60%, 65% {
+    transform: translateX(-1620px);
+  }
+  70%, 75% {
+    transform: translateX(-1890px);
+  }
+  80%, 100% {
+    transform: translateX(0); 
+  }
+}
+
+
+.wonder-track .wonder-card:nth-child(1):hover {
+  animation: scaleCenter 24s infinite ease-in-out;
+  transform: scale(1);
+}
+
+.wonder-track .wonder-card:nth-child(2):hover {
+  animation: scaleCenter 24s infinite ease-in-out 6s;
+   transform: scale(1);
+   
+}
+.wonder-track .wonder-card:nth-child(3):hover {
+  animation: scaleCenter 24s infinite ease-in-out 9s;
+   transform: scale(1);
+   
+}
+.wonder-track .wonder-card:nth-child(4):hover {
+  animation: scaleCenter 24s infinite ease-in-out 12s;
+   transform: scale(1);
+}
+
+
+@media (max-width: 768px) {
+  .wonder-track{
+    width: calc(200px * 8);
+  }
+  .wonder-card {
+    width: 200px;
+    height: 300px;
+  }
+
+  .wonder-heading {
+    font-size: 1.5rem;
+  }
+  .wonder-caption h3 {
+    font-size: 20px;
+  }
+
+  .wonder-caption p {
+    font-size: 13px;
+  }
+
+  
+}
+@media (max-width: 480px) {
+  .wonder-card {
+    width: 200px;
+    height: 300px;
+  }
+
+  .wonder-caption h3 {
+    font-size: 16px;
+  }
+
+  .wonder-caption p {
+    font-size: 11px;
+  }
+
+  .wonder-track {
+    gap: 16px;
+    padding: 0 15px;
+  }
+}
+
+
+.discover-section {
+  padding: 60px 40px;
+  background-color: #fff;
+}
+
+.discover-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.discover-title h1 {
+  font-size: 110px;
+  color:#A1A1A1;
+  font-weight: 900;
+}
+
+.discover-title p {
+  font-size: 32px;
+  color:#A1A1A1;
+  margin-top: 5px;
+}
+
+.card-container {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.attraction-card {
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.attraction-card:hover {
+  transform: translateY(-30px);
+}
+
+.attraction-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 16px;
+}
+
+.card-text h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.card-text p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e10000;
+}
+.footer {
+  background: url('incredible_india/india190.jpg') no-repeat center/cover;
+  color: white;
+  padding: 3rem 1.5rem;
+
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+}
+
+.logo-col .logo {
+  width: 160px;
+  margin-bottom: 1rem;
+}
+
+.footer-col h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+  font-size: 19px;
+}
+
+.subscribe-btn {
+  background-color: #ff1a1a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.subscribe-btn:hover {
+  background-color: #e60000;
+}
+
+.qr-code {
+  width: 100px;
+  margin-top: 1rem;
+}
+
+.footer hr {
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,0.4);
+  margin: 2rem 0 1rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 17px;
+}
+
+.footer-bottom a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .main-header {
+    height: 20vh;
+    padding: 0.5rem 1rem;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0.5rem 1rem;
+  }
+
+  #logo {
+    position: static;
+    right: 0;
+    margin-bottom: 40px;
+  }
+
+  #logo img {
+    width: 120px; /* scale down logo */
+    height: auto;
+  }
+
+  .navbar .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    position: static;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    margin-top: -40px;
+  }
+
+  .navbar .nav-links a {
+    font-size: 18px;
+    right: 0;
+    display: block;
+  }
+
+  .header-icons {
+    position: static;
+    top: 0;
+    margin: 10px 0 0 0;
+    gap: 25px;
+    justify-content: center;
+    font-size: 24px;
+  }
+
+  .header-icons a {
+    color: white;
+  }
+
+
+.cards-track{
+      margin-top: 20px;
+    }
+  /* Hero text resizing */
+  .top-text h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-top: 0;
+  }
+  .top-text p {
+    font-size: 18px;
+  }
+  .overlay-content h1{
+    font-size: 32px;
+  }
+  .overlay-content p{
+    font-size: 12px;
+    text-align: center;
+  }
+.discover-btn{
+  margin-top: 10px;
+  
+  font-size: 15px;
+}
+
+  .cards-container {
+   margin-top: -30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+  .card {
+    width: 250px;
+    flex-direction: column;
+    height: 200px;
+  }
+
+
+}
+@media (max-width: 480px) {
+  .hero-section {
+    height: auto; /* let height grow with content */
+    position: relative;
+  }
+   .attraction-hero{
+    height: 50vh
+   }
+  .hero-image {
+    height: 140vh; 
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .overlay-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.4); 
+    text-align: center;
+  }
+
+  .overlay-content h1 {
+    font-size: 48px;
+    position: static;
+    margin-bottom: 8px;
+  }
+
+  .overlay-content p {
+    font-size: 18px;
+    position: static;
+    margin-bottom: 20px;
+  }
+
+  .slider-container {
+    padding: 0;
+    width: 100%;
+    
+  }
+
+  .card-track {
+    display: flex;
+    flex-direction: column;
+    width: 100% !important; 
+    gap: 15px;
+   
+  }
+
+  .cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    min-width: auto;
+    width: 100%;
+    max-width: 350px;
+    margin:30px auto;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .label {
+    font-size: 16px;
+    margin-top: 8px;
+    color: white;
+  }
+
+  .discover-btn {
+    font-size: 18px;
+    padding: 12px 30px;
+    margin-top: 25px;
+    background-color: #ff1a1a;
+    border-radius: 25px;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+}
+@media (max-width: 480px) {
+  .wonder-carousel-section {
+    height: auto;
+    padding: 20px 10px;
+    background-position: center top;
+  }
+
+  .wonder-heading {
+    font-size: 36px;
+    margin-bottom: 1rem;
+  }
+
+  .wonder-slider {
+    overflow: visible;
+    width: 100%;
+  }
+
+  .wonder-track {
+    display: flex;
+    flex-direction: column;
+    width: 100% !important;
+    animation: none !important; 
+  }
+
+  .wonder-card {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 0 auto 20px auto;
+    transform: scale(1);
+  }
+
+  .wonder-card img {
+    height: auto;
+
+  }
+
+  .wonder-caption {
+    position: static;
+    padding: 10px 15px;
+    text-align: center;
+    color: #f7b32b;
+   
+  
+  }
+
+  .wonder-caption h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .wonder-caption p {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+    color: #fff;
+  }
+}
+@media (max-width: 480px) {
+  .discover-section {
+    padding: 30px 15px;
+  }
+
+  .discover-title h1 {
+    font-size: 40px;
+  }
+
+  .discover-title p {
+    font-size: 18px;
+    margin-top: 2px;
+  }
+
+  .card-container {
+    padding: 20px 0;
+    grid-template-columns: 1fr; /* single column on mobile */
+    gap: 16px;
+  }
+
+  .attraction-card {
+    border: 1px solid #ddd;
+  }
+
+  .attraction-card:hover {
+    transform: none; 
+  }
+
+  .attraction-card img {
+    height: 200px;
+  }
+
+  .card-text h2 {
+    font-size: 1rem;
+  }
+
+  .card-text p {
+    font-size: 0.9rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

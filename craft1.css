@@ -1,0 +1,530 @@
+
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+
+
+}
+
+.main-header {
+  background-color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 90px;
+
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  color: white;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  color: white;
+  text-align: center;
+  position: relative;
+  right: 320px;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6e00;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  right: 320px;
+}
+i {
+  color: white;
+  gap: 50px;
+  font-size: 28px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-size: 30px;
+  position: relative;
+  left: 800px;
+}
+
+.header-icons a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.header-icons a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+.attraction-hero {
+  height: 80vh;
+  background: url('crafts/india36.jpeg') no-repeat center center/cover;
+  position: relative;
+}
+
+.attraction-overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.attraction-content p {
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.attraction-content h1 {
+  font-size: 90px;
+  color: #fff;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .attraction-content h1 {
+    font-size: 2.5rem;
+  }
+}
+   .popular-experiences {
+  background: url("travel/india23.jpg") no-repeat center center/cover;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+  color: white;
+  height: 80vh;
+}
+
+.popular-heading h2 {
+  font-size: 64px;
+  font-weight: 900;
+  color: #5ab4ec;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.popular-heading p {
+  font-size: 24px;
+  color: #5ab4ec;
+  margin-bottom: 50px;
+  font-weight: 500;
+}
+
+.popular-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 390px;
+  height: 480px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  background: white;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card:hover{
+  transform: translateY(-25px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+
+
+
+  .wonder-carousel-section {
+ 
+  width:100%;
+  height:80vh;
+  background: url("attractions/india30.jpg") no-repeat center center/cover;
+  text-align: center;
+  
+}
+
+.wonder-heading {
+  font-size: 120px;
+  color: white;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.wonder-slider {
+  overflow: hidden;
+  width: 100%;
+ 
+  margin: 0 auto;
+  position: relative;
+}
+
+.wonder-track {
+  display: flex;
+  width: 2000px;
+  animation: slideWonders 30s infinite ease-in-out;
+}
+
+.wonder-card {
+  width: 900px;
+  height: 600px;
+  margin: 0 10px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  transform: scale(0.85);
+  transition: transform 0.5s ease;
+}
+.wonder-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wonder-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+.wonder-caption h3 {
+  margin-top: -90px;
+  font-size: 32px;
+  color: #f7b32b;
+  font-weight: bold;
+}
+
+.wonder-caption p {
+  margin: -10px 20 0;
+  font-size: 22px;
+}
+.wonder-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+  cursor:pointer;
+}
+.wonder-card img:hover{
+  animation: scalecenter;
+}
+
+@keyframes slideWonders {
+  0%, 5% {
+    transform: translateX(0);
+  }
+  10%, 15% {
+    transform: translateX(-270px);
+  }
+  20%, 25% {
+    transform: translateX(-540px);
+  }
+  30%, 35% {
+    transform: translateX(-810px);
+  }
+  40%, 45% {
+    transform: translateX(-1080px);
+  }
+  50%, 55% {
+    transform: translateX(-1350px);
+  }
+  60%, 65% {
+    transform: translateX(-1620px);
+  }
+  70%, 75% {
+    transform: translateX(-1890px);
+  }
+  80%, 100% {
+    transform: translateX(0); 
+  }
+}
+
+
+.wonder-track .wonder-card:nth-child(1):hover {
+  animation: scaleCenter 24s infinite ease-in-out;
+  transform: scale(1);
+}
+
+.wonder-track .wonder-card:nth-child(2):hover {
+  animation: scaleCenter 24s infinite ease-in-out 6s;
+   transform: scale(1);
+   
+}
+.wonder-track .wonder-card:nth-child(3):hover {
+  animation: scaleCenter 24s infinite ease-in-out 9s;
+   transform: scale(1);
+   
+}
+.wonder-track .wonder-card:nth-child(4):hover {
+  animation: scaleCenter 24s infinite ease-in-out 12s;
+   transform: scale(1);
+}
+
+
+@media (max-width: 768px) {
+  .wonder-track{
+    width: calc(200px * 8);
+  }
+  .wonder-card {
+    width: 200px;
+    height: 300px;
+  }
+
+  .wonder-heading {
+    font-size: 1.5rem;
+  }
+  .wonder-caption h3 {
+    font-size: 20px;
+  }
+
+  .wonder-caption p {
+    font-size: 13px;
+  }
+
+  
+}
+@media (max-width: 480px) {
+  .wonder-card {
+    width: 200px;
+    height: 300px;
+  }
+
+  .wonder-caption h3 {
+    font-size: 16px;
+  }
+
+  .wonder-caption p {
+    font-size: 11px;
+  }
+
+  .wonder-track {
+    gap: 16px;
+    padding: 0 15px;
+  }
+}
+
+
+.discover-section {
+  padding: 60px 40px;
+  background-color: #fff;
+}
+
+.discover-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.discover-title h1 {
+  font-size: 110px;
+  color:#A1A1A1;
+  font-weight: 900;
+}
+
+.discover-title p {
+  font-size: 32px;
+  color:#A1A1A1;
+  margin-top: 5px;
+}
+
+.card-container {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.attraction-card {
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.attraction-card:hover {
+  transform: translateY(-30px);
+}
+
+.attraction-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 16px;
+}
+
+.card-text h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.card-text p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e10000;
+}
+.footer {
+  background: url('incredible_india/india190.jpg') no-repeat center/cover;
+  color: white;
+  padding: 3rem 1.5rem;
+  width:100%;
+  height: auto;
+
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+}
+
+.logo-col .logo {
+  width: 160px;
+  margin-bottom: 1rem;
+}
+
+.footer-col h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+  font-size: 19px;
+}
+
+.subscribe-btn {
+  background-color: #ff1a1a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.subscribe-btn:hover {
+  background-color: #e60000;
+}
+
+.qr-code {
+  width: 100px;
+  margin-top: 1rem;
+}
+
+.footer hr {
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,0.4);
+  margin: 2rem 0 1rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 17px;
+}
+
+.footer-bottom a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

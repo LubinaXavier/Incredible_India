@@ -1,0 +1,1176 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+
+
+}
+
+.main-header {
+  background-color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 90px;
+
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  color: white;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  color: white;
+  text-align: center;
+  position: relative;
+  right: 320px;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6e00;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  right: 320px;
+}
+
+i {
+  color: white;
+  gap: 50px;
+  font-size: 28px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-size: 30px;
+  position: relative;
+  left: 800px;
+}
+
+.header-icons a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.header-icons a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+
+.attraction-hero {
+  height: 80vh;
+  background: url('flight/india15.jpg') no-repeat center center/cover;
+  position: relative;
+}
+
+.attraction-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.attraction-content p {
+  font-size: 32px;
+  color: #FFB40D;
+  margin-bottom: 0.5rem;
+}
+
+.attraction-content h1 {
+  font-size: 90px;
+  color: #fff;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .attraction-content h1 {
+    font-size: 2.5rem;
+  }
+}
+
+section.attractions {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.package-overview-container {
+
+  color: #333;
+  padding: 20px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.title-container::before {
+  content: '';
+  width: 40px;
+  height: 4px;
+  background-color: #ff0000;
+  margin-right: 20px;
+}
+
+.title-container h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 23px;
+}
+
+@media (max-width: 768px) {
+  .package-overview-container {
+    padding: 15px;
+  }
+
+  .title-container h1 {
+    font-size: 2em;
+  }
+
+  p {
+    font-size: 1em;
+  }
+}
+
+.tabs-container {
+  display: flex;
+  width: 70%;
+  margin-left: 280px;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #e6f0ff;
+  border-radius: 10px;
+  padding: 10px;
+  gap: 15px;
+}
+
+.tab {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  padding: 10px 20px;
+  white-space: nowrap;
+  position: relative;
+}
+
+.tab:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 80%;
+  background-color: #ccc;
+}
+
+.tab.active {
+  background-color: #ff3300;
+  color: white;
+  border-radius: 20px;
+  padding: 10px 25px;
+}
+
+@media (max-width: 768px) {
+  .tabs-container {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .tab {
+    font-size: 1em;
+    padding: 8px 15px;
+  }
+
+  .tab:not(:last-child)::after {
+    content: none;
+  }
+
+  .tab.active {
+    padding: 8px 18px;
+  }
+}
+
+.time {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ padding-top: 60px;
+  margin: 0;
+  padding: 20px;
+ 
+}
+
+.timeline-container {
+  width: 100%;
+  max-width: 1300px;
+  box-sizing: border-box;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.card:last-child {
+  margin-bottom: 0;
+}
+
+.day-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 30px;
+}
+
+.day-title-wrapper {
+  flex: 1;
+  min-width: 200px;
+}
+
+.day-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.inclusions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.inclusion-item {
+  color: #ff0000;
+  font-weight: 500;
+  white-space: wrap;
+  font-size: 20px;
+}
+
+
+.flight-details,
+.transfer-details {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+.card-icon {
+  font-size: 3em;
+  color: #333;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.card-subheading {
+  font-size: 20px;
+  color: #666;
+  margin: 0 0 20px 0;
+}
+
+.flight-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.flight-point {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 80px;
+}
+
+.flight-info {
+  font-size: 19px;
+  color: #666;
+  line-height: 1.2;
+}
+
+
+.flight-time {
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+
+.flight-route {
+  flex: 2;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.flight-route::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #ff0000;
+  z-index: 0;
+}
+
+.duration-box {
+  background-color: white;
+  padding: 4px 15px;
+  border: 1px solid #ff0000;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff0000;
+  z-index: 1;
+  position: relative;
+}
+
+.class-info {
+  font-size: 17px;
+  color: #666;
+  margin-top: 5px;
+  z-index: 1;
+}
+
+
+.places-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+  color: #666;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 30px;
+  font-size: 18px;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .day-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .day-title-wrapper, .inclusions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .inclusions {
+    gap: 10px;
+  }
+  
+  .flight-details,
+  .transfer-details {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .card-icon {
+    margin-bottom: 15px;
+  }
+  
+  .flight-timeline {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .flight-point {
+    margin-bottom: 10px;
+  }
+
+  .flight-route {
+    margin: 10px 0;
+  }
+  
+  .flight-route::before {
+    display: none;
+  }
+
+  .places-list {
+    flex-direction: column;
+    padding-left: 20px;
+  }
+}
+.days {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 20px;
+}
+
+.card-container {
+  width: 100%;
+  max-width: 1300px;
+ 
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  padding: 25px;
+}
+
+.card-transfer {
+  gap: 25px;
+}
+
+.card-checkin {
+  gap: 25px;
+}
+
+.card-icon img {
+  width: 48px;
+  height: 48px;
+}
+
+.card-image img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+
+.card-subtitle {
+  font-size: 20px;
+  color: #666;
+  margin: 0 0 10px 0;
+}
+
+.places-list {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .card-transfer,
+  .card-checkin {
+    gap: 15px;
+  }
+
+  .card-icon {
+    margin-bottom: 10px;
+  }
+
+  .card-image {
+    margin-bottom: 15px;
+  }
+
+  .card-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-content {
+    width: 100%;
+  }
+
+  .places-list {
+    flex-direction: column;
+    padding-left: 0;
+    list-style: none;
+  }
+}
+.day2 {
+
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+  margin: 0;
+  padding: 20px;
+}
+
+.timeline-container2 {
+  width: 100%;
+  max-width: 1300px;
+  box-sizing: border-box;
+
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+
+.day-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.day-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.inclusions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.inclusion-item {
+  color: #ff0000;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+
+.sightseeing-details {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.icon-container {
+  font-size: 3em;
+  color: #333;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.details-content {
+  flex-grow: 1;
+}
+
+.card-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.tour-type {
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 15px 0;
+}
+
+.places-to-visit ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  font-size: 18px;
+  color: #333;
+}
+
+
+@media (max-width: 768px) {
+  .day-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .inclusions {
+    gap: 10px;
+    justify-content: flex-start;
+  }
+  
+  .sightseeing-details {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .icon-container {
+    margin-bottom: 15px;
+  }
+
+  .places-to-visit ul {
+    flex-direction: column;
+    padding-left: 20px;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+.day3 {
+  
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 20px;
+}
+
+.timeline-container3 {
+  width: 100%;
+  max-width: 1300px;
+  box-sizing: border-box;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  padding: 25px;
+}
+
+.day-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.day-title {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.inclusions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.inclusion-item {
+  color: #ff0000;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.check-out-details {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.card-image img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.hotel-name {
+  font-size: 1em;
+  color: #666;
+  margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  .day-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .inclusions {
+    gap: 10px;
+    justify-content: flex-start;
+  }
+
+  .check-out-details {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .card-image img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+  }
+  
+  .card-content {
+    width: 100%;
+  }
+}
+.day3 {
+ 
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 20px;
+}
+
+.flight-card-container {
+  width: 100%;
+  max-width: 1300px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.flight-card-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.flight-card-icon {
+  font-size: 3.5em;
+  color: #333;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.flight-details-wrapper {
+  flex-grow: 1;
+}
+
+.flight-main-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.flight-sub-info {
+  color: #666;
+  font-size: 18px;
+  margin: 0 0 5px 0;
+}
+
+.flight-timeline-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.flight-departure,
+.flight-arrival {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: left;
+  min-width: 80px;
+}
+
+.flight-departure {
+  align-items: flex-start;
+}
+
+.flight-arrival {
+  align-items: flex-end;
+}
+
+.flight-time {
+  font-weight: bold;
+  font-size: 20px;
+  margin: 0;
+  
+}
+
+.flight-city,
+.flight-airline,
+.flight-number {
+  font-size: 0.9em;
+  color: #666;
+  margin: 2px 0 0 0;
+}
+
+.flight-path {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin: 0 15px;
+}
+
+.flight-path::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #ff0000;
+  z-index: 0;
+}
+
+.duration-pill {
+  background-color: white;
+  padding: 4px 12px;
+  border: 1px solid #ff0000;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #ff0000;
+  z-index: 1;
+  position: relative;
+}
+
+.flight-class {
+  font-size: 0.8em;
+  color: #666;
+  margin-top: 5px;
+  z-index: 1;
+}
+
+
+@media (max-width: 768px) {
+  .flight-card-container {
+    padding: 20px;
+  }
+  
+  .flight-card-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .flight-card-icon {
+    margin-bottom: 10px;
+  }
+  
+  .flight-details-wrapper {
+    width: 100%;
+  }
+
+  .flight-main-heading {
+    font-size: 1.4em;
+  }
+  
+  .flight-timeline-details {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .flight-departure,
+  .flight-arrival {
+    align-items: center;
+  }
+  
+  .flight-path {
+    margin: 15px 0;
+    width: 100%;
+    padding: 0;
+  }
+  
+  .flight-path::before {
+    display: none;
+  }
+
+  .flight-airline, .flight-number {
+    display: block;
+    margin-top: 2px;
+  }
+
+  .flight-city {
+    margin-top: 5px;
+  }
+}
+
+.trip {
+ 
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+  margin: 0;
+  padding: 20px;
+}
+
+.booking-card-container {
+  width: 100%;
+  max-width: 1300px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.logo-section {
+  flex-grow: 1;
+}
+
+.makemytrip-logo {
+  max-width: 150px;
+  height: auto;
+}
+
+.booking-details-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.price {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.book-now-button {
+  background-color: #ff0000;
+  color: white;
+  font-size: 1em;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.book-now-button:hover {
+  background-color: #e60000;
+}
+
+
+@media (max-width: 768px) {
+  .booking-card-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .logo-section {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  .booking-details-section {
+    width: 100%;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .price {
+    font-size: 2em;
+  }
+  
+  .book-now-button {
+    width: 100%;
+  }
+}
+
+.footer {
+  background: url('incredible_india/india190.jpg') no-repeat center/cover;
+  color: white;
+  padding: 3rem 1.5rem;
+
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+}
+
+.logo-col .logo {
+  width: 160px;
+  margin-bottom: 1rem;
+}
+
+.footer-col h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+  font-size: 19px;
+}
+
+.subscribe-btn {
+  background-color: #ff1a1a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.subscribe-btn:hover {
+  background-color: #e60000;
+}
+
+.qr-code {
+  width: 100px;
+  margin-top: 1rem;
+}
+
+.footer hr {
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,0.4);
+  margin: 2rem 0 1rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 17px;
+}
+
+.footer-bottom a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}

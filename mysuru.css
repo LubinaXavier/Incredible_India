@@ -1,0 +1,529 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Montserrat", sans-serif;
+
+
+}
+
+.main-header {
+  background-color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 90px;
+
+}
+
+.containers {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  color: white;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  color: white;
+  text-align: center;
+  position: relative;
+  right: 320px;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6e00;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  right: 320px;
+}
+
+
+
+i {
+  color: white;
+  gap: 50px;
+  font-size: 28px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-size: 30px;
+  position: relative;
+  left: 800px;
+}
+
+.header-icons a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.header-icons a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+
+.content1 {
+  width: 100%;
+  height: 95vh;
+  background-color: black;
+  overflow: hidden;
+}
+.nav-text {
+  position: relative;
+  top: 930px;
+  left: 30px;
+  z-index: 10;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-text a {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(5px);
+  transition: background 0.3s, color 0.3s;
+  font-family: "Montserrat", sans-serif;
+}
+
+.nav-text a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+.hero-banner {
+  position: relative;
+  text-align: left;
+}
+
+.main-hero-img {
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+}
+
+.hero-title {
+  position: absolute;
+  top: 40px;
+  left: 50px;
+  font-size: 3rem;
+  color: white;
+  font-weight: 800;
+}
+
+.thumbnail-strip {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.8rem;
+  overflow-x: auto;
+  background: #fff;
+  border-top: 3px solid #eee;
+}
+
+.thumbnail-strip img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.content-box {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.text-column {
+  flex: 2;
+}
+
+.text-column h2 {
+  font-size: 38px;
+  margin-bottom: 1rem;
+}
+
+.text-column p {
+  line-height: 1.6;
+  font-size: 23px;
+  margin-bottom: 1rem;
+}
+.attraction-hero {
+  height: 80vh;
+  background: url('mysuru/india15.jpeg') no-repeat center center/cover;
+  position: relative;
+}
+
+.attraction-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.attraction-content p {
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.content-box {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.text-column {
+  flex: 2;
+}
+
+.text-column h2 {
+  font-size: 38px;
+  margin-bottom: 1rem;
+}
+
+.text-column p {
+  line-height: 1.6;
+  font-size: 23px;
+  margin-bottom: 1rem;
+}
+
+.read-more-btn {
+  background: red;
+  color: white;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: 40px;
+}
+
+.info-card {
+  width: 500px;
+  /* height: 650px; */
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0,0,0,0.08);
+  margin: auto;
+  margin-top: -100px;
+}
+
+.map-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.temp-info {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f2f2f2;
+}
+
+.temp-info p {
+  margin: 4px 0;
+  font-size: 22px;
+}
+
+.monthly-link {
+  color: red;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.month-label {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.temp-range {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.arrow {
+  font-size: 20px;
+  color: red;
+  cursor: pointer;
+}
+
+.divider-line {
+  height: 1px;
+  background: #ccc;
+  margin: 0 1rem;
+}
+
+.travel-info {
+  padding: 1rem;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.info-title {
+  color: red;
+  font-weight: bold;
+}
+   .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header section with the title and "Day 1" label */
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .day-label-container {
+            position: relative;
+            width: 100px;
+            height: 50px;
+        }
+
+        .day-label {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: #5d9cec;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 25px;
+            text-align: center;
+            z-index: 2;
+        }
+
+        /* The vertical dotted line from the label */
+        .day-label-container::after {
+            content: '';
+            position: absolute;
+            top: 50px;
+            right: 25px;
+            height: 100px;
+            border-left: 2px dotted #5d9cec;
+            z-index: 1;
+        }
+
+        /* The main image section */
+        .image-container {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .main-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Media query for smaller screens */
+        @media (max-width: 768px) {
+            .title {
+                font-size: 1.5rem;
+            }
+            .header-section {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .day-label-container {
+                position: static;
+                width: 100%;
+                height: auto;
+                display: flex;
+                justify-content: flex-end;
+                margin-top: 10px;
+            }
+            .day-label {
+                position: static;
+            }
+             .day-label-container::after {
+                 content: none; /* Hide the dotted line on mobile */
+             }
+        }
+.card-buttons {
+  display: flex;
+  justify-content: space-evenly;
+  background: red;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 36px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  flex: 1;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.icon-btn:last-child {
+  border-right: none;
+}
+.footer {
+  background: url('incredible_india/india190.jpg') no-repeat center/cover;
+  color: white;
+  padding: 3rem 1.5rem;
+
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+}
+
+.logo-col .logo {
+  width: 160px;
+  margin-bottom: 1rem;
+}
+
+.footer-col h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+  font-size: 19px;
+}
+
+.subscribe-btn {
+  background-color: #ff1a1a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.subscribe-btn:hover {
+  background-color: #e60000;
+}
+
+.qr-code {
+  width: 100px;
+  margin-top: 1rem;
+}
+
+.footer hr {
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,0.4);
+  margin: 2rem 0 1rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 17px;
+}
+
+.footer-bottom p {
+  color: white;
+
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+.discover{
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.discover-link{
+  
+  
+  margin-left: 45%;
+  background-color:red;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+ 
+
+.attraction-content h1 {
+  font-size: 90px;
+  color: #fff;
+  font-weight: 800;
+}

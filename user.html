@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>signup - Incredible India</title>
+  <script src="https://kit.fontawesome.com/b3425f7943.js" crossorigin="anonymous"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abel&family=Archivo:ital,wght@0,100..900;1,100..900&family=Arimo:ital,wght@0,400..700;1,400..700&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Fredericka+the+Great&family=Gravitas+One&family=Great+Vibes&family=League+Spartan:wght@100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=M+PLUS+Rounded+1c&family=Manrope:wght@200..800&family=Merienda:wght@300..900&family=Miltonian&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Playball&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sorts+Mill+Goudy:ital@0;1&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Tagesschrift&family=The+Nautigal:wght@400;700&family=Train+One&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+    <style>
+
+        * {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Montserrat", sans-serif;
+
+
+}
+
+.main-header {
+  background-color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 90px;
+
+}
+
+.containers {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  color: white;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+
+}
+
+.navbar .nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  color: white;
+  text-align: center;
+  position: relative;
+  right: 320px;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff6e00;
+}
+
+#logo {
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  right: 320px;
+}
+
+
+i {
+  color: white;
+  gap: 50px;
+  font-size: 28px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-size: 30px;
+  position: relative;
+  left: 800px;
+}
+
+.header-icons a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.header-icons a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+
+.nav-text {
+  position: relative;
+  top: 930px;
+  left: 30px;
+  z-index: 10;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+
+.nav-text a {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(5px);
+  transition: background 0.3s, color 0.3s;
+  font-family: "Montserrat", sans-serif;
+}
+
+.nav-text a:hover {
+  color: #b84020;
+  transform: scale(1.2);
+}
+
+.container {
+  display: flex;
+  min-height: 80vh;
+  
+}
+
+.left-side {
+  flex: 1;
+}
+
+.left-side img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.right-side {
+  flex: 1;
+  padding: 60px 40px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.form-toggle {
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.form-toggle a {
+  text-decoration: none;
+  margin-right: 20px;
+  color: black;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.form-toggle a.active {
+  color: red;
+}
+
+.form input {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+.submit-btn {
+  background-color: red;
+  color: white;
+  padding: 12px 40px;
+  font-size: 20px;
+  font-weight: 600;
+
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.submit-btn:hover{
+background-color: darkred;
+
+}
+.captcha img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.help-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-side,
+  .right-side {
+    flex: none;
+    width: 100%;
+  }
+
+  .right-side {
+    padding: 40px 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .form-toggle {
+    font-size: 16px;
+  }
+
+  .form input {
+    font-size: 14px;
+  }
+
+  .submit-btn {
+    padding: 10px 30px;
+    font-size: 16px;
+  }
+}
+
+    </style>
+</head>
+<body>
+
+   <header class="main-header">
+      <div class="containers">
+         <div id="logo"><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/incredible_india.html#india360" aria-label="Logo Link"><img src="india001.svg" alt="Logo Image" /></a>
+</div>
+        <div class="header-icons">
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="#"><i class="fa-solid fa-user"></i></a>
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/likes.html"><i class="fa-regular fa-heart"></i></a>
+          <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/menu.html"><i class="fa-solid fa-bars"></i></a>
+        </div>
+        <nav class="navbar">
+          <ul class="nav-links">
+
+            <li><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/destinations.html">Destinations</a></li>
+            <li><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/experience.html">Experiences</a></li>
+            <li><a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/plan.html">Plan Your Trip</a></li>
+
+          </ul>
+        </nav>
+      </div>
+
+    </header>
+ <div class="container">
+    <div class="left-side">
+      <img src="incredible_india/india187.jpeg" alt="signup Background">
+    </div>
+    <div class="right-side">
+      <button class="close-btn"> <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/incredible_india.html" class="close-btn">✕</a></button>
+      <h1>Create your account</h1>
+      <div class="form-toggle">
+        <a href="#" class="active">Signup</a>|
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/PROJECT/login.html">Login</a>
+      </div>
+      <form class="form">
+        <input type="text" placeholder="Full Name*" required />
+        <input type="email" placeholder="Email Address*" required />
+        <input type="password" placeholder="Password*" required />
+        <input type="password" placeholder="Confirm Password*" required />
+        <button type="submit" class="submit-btn">Signup</button>
+      </form>
+    </div>
+  </div>
+</body>
+</body>
+</html>
